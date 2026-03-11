@@ -1,0 +1,132 @@
+body{
+    background-color: darkred;
+    
+}
+.padre{
+    background-color: red;
+    display: grid;
+    grid-template-areas:
+    "caja1 caja1 caja1"
+    "caja2 caja3 caja4"
+    "caja5 caja5 caja6"
+    "caja5 caja5 caja7"
+    "caja5 caja5 caja8"
+    "caja9 caja10 caja11"
+    "caja9 caja12 caja11" ;
+    grid-template-columns: 1fr 1fr 1fr; 
+    grid-template-rows: repeat(7, 100px); 
+    gap: 5px;
+}
+.caja1{
+    background-color: yellow;
+    grid-area: caja1;
+}
+.caja2{
+    background-color: yellow;
+    grid-area: caja2;
+}
+.caja3{
+    background-color: yellow;
+    grid-area: caja3;
+}
+.caja4{
+    background-color: yellow;
+    grid-area: caja4;
+}
+.caja5{
+    background-color: yellow;
+    grid-area: caja5;
+    position: relative;
+}
+.caja6{
+    background-color: yellow;
+    grid-area: caja6;
+}
+.caja7{
+    background-color: yellow;
+    grid-area: caja7;
+}
+.caja8{
+    background-color: yellow;
+    grid-area: caja8;
+}
+.caja9{
+    background-color: yellow;
+    grid-area: caja9;
+}
+.caja10{
+    background-color: yellow;
+    grid-area: caja10;
+}
+.caja11{
+    background-color: yellow;
+    grid-area: caja11;
+}
+.caja12{
+    background-color: yellow;
+    grid-area: caja12;
+}
+.oso {
+    position: relative;
+    width: 150px;
+    height: 200px;
+    margin: 20px auto;
+}
+
+
+.cabeza {
+    width: 80px;
+    height: 80px;
+    background-color: crimson;
+    border-radius: 50%;
+    position: relative;
+    margin: 0 auto;
+}
+
+
+.oreja {
+    width: 30px;
+    height: 30px;
+    background-color: crimson;
+    border-radius: 50%;
+    position: absolute;
+    top: -10px;
+}
+.oreja.izq { left: -5px; }
+.oreja.der { right: -5px; }
+
+
+.ojos {
+    width: 12px;
+    height: 12px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 30px;
+}
+.ojos.izq { left: 20px; }
+.ojos.der { right: 20px; }
+
+
+.boca {
+    width: 28px;
+    height: 12px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 15px;
+    left: 28px;
+}
+
+
+.pansa {
+    width: 150px;
+    height: 190px;
+    background-color: pink;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -70px;
+    left: 15px;
+}
+
+
